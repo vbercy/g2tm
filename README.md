@@ -299,8 +299,6 @@ python ./segm/fastsv_iters.py <model_path> <dataset_name> \
 
 See [RESULTS](./RESULTS.md) for some comparative results for Segmenter + G2TM and the corresponding model checkpoints.
 
-**NOTE:** We are still looking for a solution to host all model checkpoints, in the meantime do not hesitate to request the checkpoints by contacting one of the authors.
-
 ## Upcoming Features 
 
 ```
