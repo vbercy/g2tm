@@ -271,8 +271,6 @@ See [RESULTS](./RESULTS.md) for some comparative results for ViT + G2TM and the 
 
 **NOTE:** We are still looking for a solution to host all model checkpoints, in the meantime do not hesitate to request the checkpoints by contacting one of the authors.
 
-**WARNING: For now, results above are given using the NetworkX implementation of G2TM, therefore differences in the throughput scores can occur if you use other implementations.**
-
 ## Upcoming Features 
 
 ```
